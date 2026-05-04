@@ -1,4 +1,4 @@
-# D4.4 - A GUI for common simulation workflows
+# D4.4 - Release of documentation of the design of a GUI accessible to non-experts of simulations, and pilot implementation for at least one common workflow interface
 
 This deliverable provides documentation for the design of a graphical user interface (GUI) to drive common simulation workflows in materials science. The GUI is designed to be user-friendly and intuitive, accessible to both experts and non-experts in the field. A demonstration of the GUI is provided as part of the broader [ELN-WFMS interoperability demonstration](https://github.com/ord-premise/finales-mediated-eln-wfms-interoperability) in D1.3.
 
