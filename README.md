@@ -1,23 +1,24 @@
-# D#.# - Title
+# D4.4 - A GUI for common simulation workflows
 
-Short description of deliverable
+This deliverable provides documentation for the design of a graphical user interface (GUI) to drive common simulation workflows in materials science. The GUI is designed to be user-friendly and intuitive, accessible to both experts and non-experts in the field.
 
 ## Authors
 
-- Name (Institute)
-- ...
+- Edan Bainglass (PSI)
 
 ## Goal
 
-Longer description of what this repository delivers w.r.t PREMISE.
+The goal of this deliverable is to provide a comprehensive overview of how the PREMISE team, along with the broader AiiDAlab team, designs and implements GUIs for materials science simulations accessible to a wide range of users. Furthermore, the deliverable aims to provide a GUI fully decoupled from the underlying simulation software, focusing the user on the scientific workflow rather than the technical details and underlying software.
 
 ## Achievement
 
-Describe here how this repository achieves the above goal.
+Much of the design and implementation principles behind the GUI are described in the recent publications on the [AiiDAlab platform](https://arxiv.org/abs/2512.22173) and the flagship [AiiDAlab Quantum ESPRESSO app](https://doi.org/10.1038/s41524-025-01936-4). The specific design and implementation of the GUI for common simulation workflows is given in the documentation of the AiiDAlab [AiiDA Common Workflows (ACWF) app](https://github.com/edan-bainglass/aiidalab-acwf.git).
 
 ## External links
 
-List here any relevant tools used in preparing this deliverable that are not maintained by PREMISE.
+- [AiiDAlab platform](https://aiidalab.net/)
+- [AiiDA Common Workflows](https://aiida-common-workflows.readthedocs.io/)
+- [AiiDA Common Workflows (ACWF) app](https://github.com/edan-bainglass/aiidalab-acwf.git)
 
 ## Acknowledgements
 
