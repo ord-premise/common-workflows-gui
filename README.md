@@ -12,7 +12,7 @@ The goal of this deliverable is to provide a comprehensive overview of how the P
 
 ## Achievement
 
-Much of the design and implementation principles behind the GUI are described in the recent publications on the [AiiDAlab platform](https://arxiv.org/abs/2512.22173) and the flagship [AiiDAlab Quantum ESPRESSO app](https://doi.org/10.1038/s41524-025-01936-4). The specific design and implementation of the GUI for common simulation workflows is given in the documentation of the AiiDAlab [AiiDA Common Workflows (ACWF) app](https://github.com/edan-bainglass/aiidalab-acwf.git).
+Much of the design and implementation principles behind the GUI are described in the recent publications on the [AiiDAlab platform](https://doi.org/10.1039/D5DD00567A) and the flagship [AiiDAlab Quantum ESPRESSO app](https://doi.org/10.1038/s41524-025-01936-4). The specific design and implementation of the GUI for common simulation workflows is given in the documentation of the AiiDAlab [AiiDA Common Workflows (ACWF) app](https://github.com/edan-bainglass/aiidalab-acwf.git).
 
 ## External links
 
